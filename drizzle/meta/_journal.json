@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1780884697568,
+      "tag": "0000_loving_komodo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1780887511758,
+      "tag": "0001_smiling_synch",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1780905358064,
+      "tag": "0002_simple_shiver_man",
+      "breakpoints": true
+    }
+  ]
+}
